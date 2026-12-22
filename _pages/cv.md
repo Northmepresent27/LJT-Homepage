@@ -19,7 +19,7 @@ redirect_from:
 ## Education
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024–Present
-  - First-year PhD candidate, HKUST NLP Group
+  - First-year PhD candidate, HKUST NLP Group led by Professor Junxian He
   - Advisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
   - Graduated in June 2024
@@ -60,23 +60,23 @@ redirect_from:
 3. **On the Universal Truthfulness Hyperplane Inside LLMs** (2024)
    - First author: Junteng Liu
    - Authors: Shiqi Chen, Yu Cheng, Junxian He
-   - Published at EMNLP 2024
+   - Published at EMNLP 2024 (Conference on Empirical Methods in Natural Language Processing)
    - GitHub code repository: Universal_Truthfulness_Hyperplane
 
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (2024)
    - Co-author: Junteng Liu
    - Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
-   - Published at ICML 2024
+   - Published at ICML 2024 (International Conference on Machine Learning)
 
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (2023)
    - Co-author: Junteng Liu
    - Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He
-   - Published at NeurIPS 2023
+   - Published at NeurIPS 2023 (Neural Information Processing Systems)
 
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (2023)
    - Co-author: Junteng Liu
    - Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
-   - Published at NeurIPS 2023
+   - Published at NeurIPS 2023 (Neural Information Processing Systems)
 
 ## Awards
 
