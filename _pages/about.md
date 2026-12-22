@@ -13,7 +13,7 @@ First-year PhD candidate at HKUST NLP Group.
 
 ## About Me
 
-I am a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology, affiliated with the HKUST NLP Group and advised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
+I am a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology, affiliated with the HKUST NLP Group led by Professor Junxian He, who is also my PhD advisor. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
 
 ## Academic Background
 
@@ -65,25 +65,25 @@ Professor Junxian He previously advised Junteng Liu during undergraduate studies
 3. **On the Universal Truthfulness Hyperplane Inside LLMs**
    - First author: Junteng Liu
    - Authors: Shiqi Chen, Yu Cheng, Junxian He
-   - Published at EMNLP 2024
+   - Published at EMNLP 2024 (Conference on Empirical Methods in Natural Language Processing)
    - GitHub code repository: Universal_Truthfulness_Hyperplane
 
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**
    - Co-author: Junteng Liu
    - Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
-   - Published at ICML 2024
+   - Published at ICML 2024 (International Conference on Machine Learning)
 
 ### 2023
 
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**
    - Co-author: Junteng Liu
    - Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He
-   - Published at NeurIPS 2023
+   - Published at NeurIPS 2023 (Neural Information Processing Systems)
 
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations**
    - Co-author: Junteng Liu
    - Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
-   - Published at NeurIPS 2023
+   - Published at NeurIPS 2023 (Neural Information Processing Systems)
 
 ## Contact
 
